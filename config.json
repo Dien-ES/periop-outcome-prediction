@@ -1,0 +1,16 @@
+{
+  "outcomes": ["mort_30", "aki", "mins", "icu_care", "icu_los_3"],
+  "demographics": ["age", "sex", "weight", "height", "bmi", "antype", "rel_orin_time", "asa"],
+  "labs": ["albumin", "alp", "alt", "aptt", "ast", "bun", "calcium", "chloride", "creatinine", "glucose", "hb", "hco3", "hct", "lymphocyte", "paco2", "pao2", "ph", "platelet", "potassium", "ptinr", "sao2", "seg", "sodium", "total_bilirubin", "total_protein", "wbc", "be", "crp"],
+  "ward_signals": ["sbp", "dbp", "mbp", "hr", "spo2", "rr", "bt"],
+  "signals": ["hr", "bt", "nibp_dbp", "nibp_mbp", "nibp_sbp", "art_dbp", "art_mbp", "art_sbp", "rr", "spo2", "fio2", "peep", "pip", "vt", "etco2", "etsevo", "uo"],
+  "summary_statistics": ["min", "max", "mean", "median", "std", "qtile10", "qtile90"],
+  "signal_statistics": ["entropy", "energy_norm", "trend_per_min"],
+  "folds": 5,
+  "trials": 100,
+  "seed": 101,
+  "test_fraction": 0.2,
+  "bootstrap_replicates": 5000,
+  "device": "gpu",
+  "model_threads": 6
+}
